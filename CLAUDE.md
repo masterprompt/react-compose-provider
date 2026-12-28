@@ -33,3 +33,10 @@ Canonical defaults (needs-triage, needs-info, ready-for-agent, ready-for-human, 
 ### Domain docs
 
 Single-context: `CONTEXT.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+## Rules for agents
+
+AI agents and automated sessions working in this repo keep to these, on top of everything above.
+
+- Tests must pass, and a change bumps the version and the changelog in the same PR.
+- Never publish to npm. The PR states the new version and, under "After merge", the publish step for the owner.
